@@ -2,6 +2,8 @@
 
 LORA (Long Range) and LoRaWAN are two related but different concepts in the field of wireless communications, especially in the context of the Internet of Things (IoT).
 
+![image](https://github.com/ElectronicCats/CatWANShield/assets/44976441/21a9ab27-b64b-4d26-9cc8-77b183c89a5e)
+
 ## What is LoRa (Long Range)?
 
 **LoRa** is a wireless signal modulation technology designed to enable long-distance communications with low power consumption. The term "long-range" refers to the ability to transmit data over considerable distances, even in urban environments or in the presence of interference.
@@ -15,6 +17,8 @@ LORA (Long Range) and LoRaWAN are two related but different concepts in the fiel
 ## What is LoRaWAN (Long Range Wide Area Network)?
 
 **LoRaWAN** is a low-power wide-area network (LPWAN) protocol that uses LoRa technology to enable communication between IoT devices and a centralized network.
+
+![image](https://github.com/ElectronicCats/CatWANShield/assets/44976441/858947b9-b057-41bf-9700-41d6721ef1a1)
 
 ### Key features:
 * **Network topology:** Organizes devices in a star network topology, where end devices (nodes) communicate with base stations (gateways), and these base stations send data to a central network.
