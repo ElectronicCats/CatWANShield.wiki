@@ -20,6 +20,15 @@ LORA (Long Range) and LoRaWAN are two related but different concepts in the fiel
 * **Obstacle penetration:** Can penetrate walls and other obstacles relatively easily.
 * **Free frequency:** Operates in unlicensed frequency bands, allowing its use without license fees.
 
+LoRa by itself is not very widely used. This is because LoRa is a modulation technology that provides a number of advantages, such as long-range, low power consumption, and interference resistance. However, LoRa does not provide a number of additional features that are necessary for it to be a viable technology for IoT applications, such as security, network management, and scalability.
+
+Despite these limitations, you can do the following using LoRa:
+* **Device-to-Device Communication**
+* **Long distance measurements**
+* **Long distance control devices**
+
+By incorporating LoRaWAN, IoT solutions become more complete and versatile. The protocol addresses the limitations of LoRa by adding essential features like secure device management, network scalability, and standardized procedures for device communication. This makes LoRaWAN a preferred choice for building robust, scalable, and secure IoT applications.
+
 ## What is LoRaWAN (Long Range Wide Area Network)?
 
 **LoRaWAN** is a low-power wide-area network (LPWAN) protocol that uses LoRa technology to enable communication between IoT devices and a centralized network.
