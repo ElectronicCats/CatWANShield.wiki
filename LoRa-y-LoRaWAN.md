@@ -2,11 +2,17 @@
 
 LORA (Long Range) and LoRaWAN are two related but different concepts in the field of wireless communications, especially in the context of the Internet of Things (IoT).
 
-![image](https://github.com/ElectronicCats/CatWANShield/assets/44976441/21a9ab27-b64b-4d26-9cc8-77b183c89a5e)
+<p align="center">
+    <img src="https://github.com/ElectronicCats/CatWANShield/assets/44976441/2551afa5-146d-478a-87bb-245edcaa24f3" width="30%">
+</p>
 
 ## What is LoRa (Long Range)?
 
 **LoRa** is a wireless signal modulation technology designed to enable long-distance communications with low power consumption. The term "long-range" refers to the ability to transmit data over considerable distances, even in urban environments or in the presence of interference.
+
+<p align="center">
+    <img src="https://github.com/ElectronicCats/CatWANShield/assets/44976441/76333dfb-bc02-4d56-8260-b2a9190cef7b" width="25%">
+</p>
 
 ### Key features:
 * **Range:** It can achieve distances of several kilometers.
@@ -18,7 +24,9 @@ LORA (Long Range) and LoRaWAN are two related but different concepts in the fiel
 
 **LoRaWAN** is a low-power wide-area network (LPWAN) protocol that uses LoRa technology to enable communication between IoT devices and a centralized network.
 
-![image](https://github.com/ElectronicCats/CatWANShield/assets/44976441/858947b9-b057-41bf-9700-41d6721ef1a1)
+<p align="center">
+    <img src="https://github.com/ElectronicCats/CatWANShield/assets/44976441/858947b9-b057-41bf-9700-41d6721ef1a1" width="60%">
+</p>
 
 ### Key features:
 * **Network topology:** Organizes devices in a star network topology, where end devices (nodes) communicate with base stations (gateways), and these base stations send data to a central network.
