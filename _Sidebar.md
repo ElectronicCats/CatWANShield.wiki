@@ -11,6 +11,7 @@
   * [How does it work?](https://github.com/ElectronicCats/CatWANShield/wiki/CatWAN-Arduino-Shield#)
 
 * [**First Steps**](https://github.com/ElectronicCats/CatWANShield/wiki/First-Steps)
+  * [Installing LoRa Library](https://github.com/ElectronicCats/CatWANShield/wiki/First-Steps#installing-lora-library)
 
 * [**Examples**](https://github.com/ElectronicCats/CatWANShield/wiki/Examples)
 
