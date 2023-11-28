@@ -4,5 +4,8 @@
 
 * [**Home**](https://github.com/ElectronicCats/CatWANShield/wiki)
 * [**FAQs**](https://github.com/ElectronicCats/CatWANShield/wiki/FAQs)
+* [**Examples**](https://github.com/ElectronicCats/CatWANShield/wiki/Examples)
+* [**LoRa and LoRaWAN**](https://github.com/ElectronicCats/CatWANShield/wiki/LoRa-and-LoRaWAN)
+* [**Schematics and Datasheets**](https://github.com/ElectronicCats/CatWANShield/wiki/Schematics-and-Datasheets)
 
 
