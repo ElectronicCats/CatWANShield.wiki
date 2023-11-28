@@ -4,7 +4,7 @@
 
 * [**Home**](https://github.com/ElectronicCats/CatWANShield/wiki)
 
-* [**CatWAN Arduino Shield**](https://github.com/ElectronicCats/CatWANShield/wiki/CatWAN-Arduino-Shield)
+* [**CatWAN Arduino LoRa Shield**](https://github.com/ElectronicCats/CatWANShield/wiki/CatWAN-Arduino-Shield)
   * [What is CatWAN Arduino Shield?](https://github.com/ElectronicCats/CatWANShield/wiki/CatWAN-Arduino-Shield#what-is-catwan-arduino-shield)
     * [Key Features](https://github.com/ElectronicCats/CatWANShield/wiki/CatWAN-Arduino-Shield#key-features)
     * [Compatible Boards](https://github.com/ElectronicCats/CatWANShield/wiki/CatWAN-Arduino-Shield#compatible-boards)
