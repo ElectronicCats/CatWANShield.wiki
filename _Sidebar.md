@@ -3,5 +3,6 @@
 </p>
 
 * [**Home**](https://github.com/ElectronicCats/CatWANShield/wiki)
+* [**FAQs**](https://github.com/ElectronicCats/CatWANShield/wiki/FAQs)
 
 
