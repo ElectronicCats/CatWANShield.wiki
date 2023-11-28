@@ -5,7 +5,7 @@
 * [**Home**](https://github.com/ElectronicCats/CatWANShield/wiki)
 
 * [**CatWAN Arduino Shield**](https://github.com/ElectronicCats/CatWANShield/wiki/CatWAN-Arduino-Shield)
-  * [What is CatWAN Arduino Shield?](https://github.com/ElectronicCats/CayenneLPP/wiki/CatWAN-Arduino-Shield#What-is-CatWAN-Arduino-Shield)
+  * [What is CatWAN Arduino Shield?](https://github.com/ElectronicCats/CayenneLPP/wiki/CatWAN-Arduino-Shield#what-is-catwan-arduino-shield)
   * [How does it work?](https://github.com/ElectronicCats/CayenneLPP/wiki/1.-CayenneLPP#how-does-it-work)
   * [Payload structure](https://github.com/ElectronicCats/CayenneLPP/wiki/1.-CayenneLPP#payload-structure)
   * [Data types](https://github.com/ElectronicCats/CayenneLPP/wiki/1.-CayenneLPP#data-types)
