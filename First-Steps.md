@@ -1,1 +1,1 @@
-# 
+To use the CatWAN Arduino LoRa Shield you only need to download the [LoRa Library](https://github.com/sandeepmistry/arduino-LoRa) and 
