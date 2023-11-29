@@ -17,11 +17,28 @@ Remember that to use this module you need to have the "_LoRa library by Sandeep 
 
 # Using LoRa
 
-In the LoRa examples, we will show seamless communication between two boards using LoRa technology. To achieve this, we will use the Arduino UNO R3 together with the CatWAN Arduino LoRa Shield and another of our boards, the BastWAN, which is compatible with LoRa technology. The BastWAN is available in our store. This combination of hardware illustrates the versatility and compatibility of different products.
+The LoRa technology, on its own, is ideal for applications that require long-range communication and low energy consumption. Its main uses include sending and receiving information over considerable distances, as well as remote control.
+
+
+In the LoRa examples, we will show seamless communication between two boards using LoRa technology. To achieve this we will need two boards that have LoRa technology.
+
+In this case, we will use the Arduino UNO R3 together with the CatWAN Arduino LoRa Shield and another of our boards, the BastWAN, which is compatible with LoRa technology. The BastWAN is available in our store. This combination of hardware illustrates the versatility and compatibility of different products.
 
 ## Example Device-to-device communication
 
-For this first example we will use the basic examples from the repository
+For this first example, we will use the basic examples from the repository, you can find this in the [LoRa Examples folder](https://github.com/ElectronicCats/CatWANShield/tree/master/Examples/LoRa_PHY).
+
+If you are using two Arduino UNO boards and two CatWAN Arduino LoRa Shields, you will only have to upload the codes from the examples folder: [LoRa Examples folder](https://github.com/ElectronicCats/CatWANShield/tree/master/Examples/LoRa_PHY).
+
+In case you use an **Arduino UNO + CatWAN Arduino LoRa Shield** and another different board with LoRa. The code to upload to your Arduino UNO must be one of those found in the [LoRa Examples folder](https://github.com/ElectronicCats/CatWANShield/tree/master/Examples/LoRa_PHY) according to its role (Sender or Receiver) and the code to upload to your other board will depend on the module and library used.
+
+We will upload the example code: "[LoRaSender](https://github.com/ElectronicCats/CatWANShield/tree/master/Examples/LoRa_PHY/LoRaSender)" to our BastWAN.
+
+We will upload the example code: "[LoRaReceiver](https://github.com/ElectronicCats/CatWANShield/tree/master/Examples/LoRa_PHY/LoRaReceiver)" to our Arduino R4 WiFi.
+
+Once our boards start communicating, we will be able to see the values we receive through the serial port:
+![image](https://github.com/ElectronicCats/CatWANShield/assets/44976441/c91f3ef9-fdc6-4fee-9541-f8e56b6f4b3c)
+
 
 # Using LoRaWAN
 
