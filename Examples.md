@@ -13,11 +13,15 @@ For the following examples, we will need an Arduino UNO board (in this case, we 
    </table>
 </div>
 
+Remember that to use this module you need to have the "_LoRa library by Sandeep Mistry_" installed. If you have not installed it yet, check the section: [Install the Library](https://github.com/ElectronicCats/CatWANShield/wiki/First-Steps#install-the-library) to install it.
+
 # Using LoRa
 
-## Example 1
+In the LoRa examples, we will show seamless communication between two boards using LoRa technology. To achieve this, we will use the Arduino UNO R3 together with the CatWAN Arduino LoRa Shield and another of our boards, the BastWAN, which is compatible with LoRa technology. The BastWAN is available in our store. This combination of hardware illustrates the versatility and compatibility of different products.
 
-## Example 2
+## Example Device-to-device communication
+
+For this first example we will use the basic examples from the repository
 
 # Using LoRaWAN
 
