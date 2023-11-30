@@ -60,10 +60,10 @@ After this, our boards should start communicating and now we will be able to see
 
 # Using LoRaWAN
 
-
+For the following examples we will use only a CatWAN Arduino LoRa Shield and an Arduino UNO R4 WiFi
 <p align="center">
-    <img src="https://github.com/ElectronicCats/CatWANShield/assets/44976441/64db546f-d8b2-4ba0-8793-94cda0bf51e7" width="50%">
-    <br><strong>Using two CatWAN Arduino LoRa Shield + Arduino UNO R4 WiFi</strong>
+    <img src="https://github.com/ElectronicCats/CatWANShield/assets/44976441/64db546f-d8b2-4ba0-8793-94cda0bf51e7" width="80%">
+    <br><strong>Using a CatWAN Arduino LoRa Shield + Arduino UNO R4 WiFi</strong>
 </p>
 
 ## LoRaWAN with ABP
