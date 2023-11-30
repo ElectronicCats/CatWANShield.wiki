@@ -39,22 +39,24 @@ If you are using two Arduino UNO boards and two CatWAN Arduino LoRa Shields, you
 
 In case you use an **Arduino UNO + CatWAN Arduino LoRa Shield** and another different board with LoRa. The code to upload to your Arduino UNO must be one of those found in the [LoRa Examples folder](https://github.com/ElectronicCats/CatWANShield/tree/master/Examples/LoRa_PHY) according to its role (Sender or Receiver) and the code to upload to your other board will depend on the module and library used.
 
+
+In this case, **we will use a BastWAN as a sender device and a CatWAN Arduino LoRa Shield + Arduino R4 WiFi as a receiver device**.
+
 <p align="center">
     <img src="https://github.com/ElectronicCats/CatWANShield/assets/44976441/da1027d3-8274-4042-b6bb-475779cfa40d" width="60%">
     <br><strong>Using a CatWAN Arduino LoRa Shield + Arduino UNO R4 WiFi and a BastWAN</strong>
 </p>
 
-We will upload the example code: "[LoRaSender](https://github.com/ElectronicCats/CatWANShield/tree/master/Examples/LoRa_PHY/LoRaSender)" to our BastWAN.
+So, we will upload the "[LoRaReceiver example code](https://github.com/ElectronicCats/CatWANShield/tree/master/Examples/LoRa_PHY/LoRaReceiver)" to our Arduino R4 WiFi.
 
-We will upload the example code: "[LoRaReceiver](https://github.com/ElectronicCats/CatWANShield/tree/master/Examples/LoRa_PHY/LoRaReceiver)" to our Arduino R4 WiFi.
+As mentioned above, when using a different board, it is necessary to use the example for the board to use, in our case, we will upload the [BastWAN Sender example code](https://github.com/ElectronicCats/BastWAN/tree/master/Examples/LoRa-PHY/LoRaSenderRAK4260) to our BastWAN.
 
-Once our boards start communicating, we will be able to see the values we receive through the serial port:
+After this, our boards should start communicating and now we will be able to see the values we receive through the serial port:
 
 <p align="center">
     <img src="https://github.com/ElectronicCats/CatWANShield/assets/44976441/c91f3ef9-fdc6-4fee-9541-f8e56b6f4b3c" width="40%">
     <br><strong>Serial Output</strong>
 </p>
-
 
 # Using LoRaWAN
 
