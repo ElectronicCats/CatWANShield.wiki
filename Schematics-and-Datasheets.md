@@ -27,7 +27,7 @@ The shield includes a dedicated power supply stage, optimizing the energy requir
     <br><strong>Power Supply Stage</strong>
 </p>
 
-## Arduino PINOUT:
+## Arduino UNO PINOUT:
 
 The shield simplifies integration with your Arduino UNO through a clear and organized PINOUT layout. This makes it easy for users to connect and configure the shield with their Arduino board, ensuring a user-friendly experience.
 Whether you are working with legacy Arduino UNO boards or the latest versions, the CatWAN Arduino LoRa Shield offers a versatile solution, allowing you to harness the capabilities of LoRa technology effortlessly. Explore the seamless integration of critical components and stages within the shield for a reliable and efficient IoT development experience.
