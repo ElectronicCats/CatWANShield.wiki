@@ -20,6 +20,8 @@
 * [**LoRa and LoRaWAN**](https://github.com/ElectronicCats/CatWANShield/wiki/LoRa-and-LoRaWAN)
 
 * [**Schematics and Datasheets**](https://github.com/ElectronicCats/CatWANShield/wiki/Schematics-and-Datasheets)
+  * [Schematics](https://github.com/ElectronicCats/CatWANShield/wiki/Schematics-and-Datasheets#schematic)
+  * [Datasheets](https://github.com/ElectronicCats/CatWANShield/wiki/Schematics-and-Datasheets#datasheet)
 
 * [**FAQs**](https://github.com/ElectronicCats/CatWANShield/wiki/FAQs)
   * [Contact Us](https://github.com/ElectronicCats/CatWANShield/wiki/FAQs#my-question-is-not-here)
