@@ -14,6 +14,7 @@
   * [Installing Arduno IDE](https://github.com/ElectronicCats/CatWANShield/wiki/First-Steps#downloading-and-installing-arduino-ide)
   * [Installing LoRa Library](https://github.com/ElectronicCats/CatWANShield/wiki/First-Steps#installing-lora-library)
   * [Installing lmic Library](https://github.com/ElectronicCats/CatWANShield/wiki/First-Steps#installing-lmic-library)
+  * [Installing Beelan LoRaWAN Library](https://github.com/ElectronicCats/CatWANShield/wiki/First-Steps#installing-beelan-lorawan-library)
 
 * [**Examples**](https://github.com/ElectronicCats/CatWANShield/wiki/Examples)
   * [LoRa Examples](https://github.com/ElectronicCats/CatWANShield/wiki/Examples#using-lora)
