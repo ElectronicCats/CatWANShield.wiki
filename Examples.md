@@ -32,7 +32,17 @@ For this first example, we will use the basic examples from the repository, you 
 
 If you are using two Arduino UNO boards and two CatWAN Arduino LoRa Shields, you will only have to upload the codes from the examples folder: [LoRa Examples folder](https://github.com/ElectronicCats/CatWANShield/tree/master/Examples/LoRa_PHY).
 
+<p align="center">
+    <img src="https://github.com/ElectronicCats/CatWANShield/assets/44976441/64db546f-d8b2-4ba0-8793-94cda0bf51e7" width="50%">
+    <br><strong>Using two CatWAN Arduino LoRa Shield + Arduino UNO R4 WiFi</strong>
+</p>
+
 In case you use an **Arduino UNO + CatWAN Arduino LoRa Shield** and another different board with LoRa. The code to upload to your Arduino UNO must be one of those found in the [LoRa Examples folder](https://github.com/ElectronicCats/CatWANShield/tree/master/Examples/LoRa_PHY) according to its role (Sender or Receiver) and the code to upload to your other board will depend on the module and library used.
+
+<p align="center">
+    <img src="https://github.com/ElectronicCats/CatWANShield/assets/44976441/da1027d3-8274-4042-b6bb-475779cfa40d" width="60%">
+    <br><strong>Using a CatWAN Arduino LoRa Shield + Arduino UNO R4 WiFi and a BastWAN</strong>
+</p>
 
 We will upload the example code: "[LoRaSender](https://github.com/ElectronicCats/CatWANShield/tree/master/Examples/LoRa_PHY/LoRaSender)" to our BastWAN.
 
@@ -48,6 +58,17 @@ Once our boards start communicating, we will be able to see the values we receiv
 
 # Using LoRaWAN
 
-## Example 1
 
-## Example 2
+<p align="center">
+    <img src="https://github.com/ElectronicCats/CatWANShield/assets/44976441/64db546f-d8b2-4ba0-8793-94cda0bf51e7" width="50%">
+    <br><strong>Using two CatWAN Arduino LoRa Shield + Arduino UNO R4 WiFi</strong>
+</p>
+
+## LoRaWAN with ABP
+For this example, we will use the [LoRa-WAN ABP example](https://github.com/ElectronicCats/CatWANShield/tree/master/Examples/LoRa_WAN/ABP) from the repository, you can find this in the [LoRa-WAN ABP folder](https://github.com/ElectronicCats/CatWANShield/tree/master/Examples/LoRa_WAN/ABP).
+
+
+## LoRaWAN with OTA
+
+For this example, we will use the [LoRa-WAN OTAA example](https://github.com/ElectronicCats/CatWANShield/tree/master/Examples/LoRa_WAN/OTAA) from the repository, you can find this in the [LoRa-WAN OTAA folder](https://github.com/ElectronicCats/CatWANShield/tree/master/Examples/LoRa_WAN/OTAA).
+
