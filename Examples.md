@@ -1,3 +1,5 @@
+As mentioned earlier, the Catwan Arduino LoRa Shield supports both LoRa and LoRaWAN technologies. In the following section, we will explore how to utilize each of these technologies for various exercises and applications.
+
 For the following examples, we will need an Arduino UNO board (in this case, we will use an Arduino UNO R4 WiFi) and the CatWAN Arduino LoRa Shield.
 
 <div align="center">
@@ -37,7 +39,11 @@ We will upload the example code: "[LoRaSender](https://github.com/ElectronicCats
 We will upload the example code: "[LoRaReceiver](https://github.com/ElectronicCats/CatWANShield/tree/master/Examples/LoRa_PHY/LoRaReceiver)" to our Arduino R4 WiFi.
 
 Once our boards start communicating, we will be able to see the values we receive through the serial port:
-![image](https://github.com/ElectronicCats/CatWANShield/assets/44976441/c91f3ef9-fdc6-4fee-9541-f8e56b6f4b3c)
+
+<p align="center">
+    <img src="https://github.com/ElectronicCats/CatWANShield/assets/44976441/c91f3ef9-fdc6-4fee-9541-f8e56b6f4b3c" width="40%">
+    <br><strong>Serial Output</strong>
+</p>
 
 
 # Using LoRaWAN
