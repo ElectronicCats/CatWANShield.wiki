@@ -14,11 +14,12 @@
   * [Installing LoRa Library](https://github.com/ElectronicCats/CatWANShield/wiki/First-Steps#installing-lora-library)
 
 * [**Examples**](https://github.com/ElectronicCats/CatWANShield/wiki/Examples)
+  * [LoRa Examples](https://github.com/ElectronicCats/CatWANShield/wiki/Examples#using-lora)
+  * [LoRaWAN Examples](https://github.com/ElectronicCats/CatWANShield/wiki/Examples#using-lorawan)
 
 * [**LoRa and LoRaWAN**](https://github.com/ElectronicCats/CatWANShield/wiki/LoRa-and-LoRaWAN)
 
 * [**Schematics and Datasheets**](https://github.com/ElectronicCats/CatWANShield/wiki/Schematics-and-Datasheets)
 
 * [**FAQs**](https://github.com/ElectronicCats/CatWANShield/wiki/FAQs)
-
-
+  * [Contact Us](https://github.com/ElectronicCats/CatWANShield/wiki/FAQs#my-question-is-not-here)
