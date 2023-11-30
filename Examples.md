@@ -74,3 +74,6 @@ For this example, we will use the [LoRa-WAN ABP example](https://github.com/Elec
 
 For this example, we will use the [LoRa-WAN OTAA example](https://github.com/ElectronicCats/CatWANShield/tree/master/Examples/LoRa_WAN/OTAA) from the repository, you can find this in the [LoRa-WAN OTAA folder](https://github.com/ElectronicCats/CatWANShield/tree/master/Examples/LoRa_WAN/OTAA).
 
+
+## LoRaWAN with ABP using the Beelan LoRaWAN library
+For this example, we will use the [Send Class A ABP example](https://github.com/ElectronicCats/Beelan-LoRaWAN/tree/master/examples/send-class-A-ABP) from the repository, you can find this in the [Beelan LoRaWAN examples](https://github.com/ElectronicCats/Beelan-LoRaWAN/tree/master/examples).
