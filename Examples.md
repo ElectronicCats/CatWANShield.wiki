@@ -60,20 +60,11 @@ After this, our boards should start communicating and now we will be able to see
 
 # Using LoRaWAN
 
-For the following examples we will use only a CatWAN Arduino LoRa Shield and an Arduino UNO R4 WiFi
+For the following examples, we will use only a CatWAN Arduino LoRa Shield and an Arduino UNO R4 WiFi
 <p align="center">
     <img src="https://github.com/ElectronicCats/CatWANShield/assets/44976441/64db546f-d8b2-4ba0-8793-94cda0bf51e7" width="80%">
     <br><strong>Using a CatWAN Arduino LoRa Shield + Arduino UNO R4 WiFi</strong>
 </p>
 
-## LoRaWAN with ABP
-For this example, we will use the [LoRa-WAN ABP example](https://github.com/ElectronicCats/CatWANShield/tree/master/Examples/LoRa_WAN/ABP) from the repository, you can find this in the [LoRa-WAN ABP folder](https://github.com/ElectronicCats/CatWANShield/tree/master/Examples/LoRa_WAN/ABP).
-
-
-## LoRaWAN with OTA
-
-For this example, we will use the [LoRa-WAN OTAA example](https://github.com/ElectronicCats/CatWANShield/tree/master/Examples/LoRa_WAN/OTAA) from the repository, you can find this in the [LoRa-WAN OTAA folder](https://github.com/ElectronicCats/CatWANShield/tree/master/Examples/LoRa_WAN/OTAA).
-
-
-## LoRaWAN with ABP using the Beelan LoRaWAN library
+## LoRaWAN with ABP Class C using the Beelan LoRaWAN library
 For this example, we will use the [Send Class A ABP example](https://github.com/ElectronicCats/Beelan-LoRaWAN/tree/master/examples/send-class-A-ABP) from the repository, you can find this in the [Beelan LoRaWAN examples](https://github.com/ElectronicCats/Beelan-LoRaWAN/tree/master/examples).
