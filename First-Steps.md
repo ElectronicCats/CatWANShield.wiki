@@ -62,7 +62,7 @@ A new window will open, and write “**Beelan**”.
  </p>
 </a>
 
-The library that you have to look for is the one that has to say “_by Eduardo Contreras_”, as in the following image.
+The library you must look for is the one from “_by Eduardo Contreras_”, as in the following image.
 
 <a>
  <p align="center">
