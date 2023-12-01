@@ -39,4 +39,4 @@ Whether you are working with legacy Arduino UNO boards or the latest versions, t
 
 # Datasheet
 
-[Datasheet](https://cdn.sparkfun.com/assets/learn_tutorials/8/0/4/RFM95_96_97_98W.pdf)
+[Download Datasheet](https://cdn.sparkfun.com/assets/learn_tutorials/8/0/4/RFM95_96_97_98W.pdf)
