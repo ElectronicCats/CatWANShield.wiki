@@ -26,4 +26,5 @@
   * [Datasheets](https://github.com/ElectronicCats/CatWANShield/wiki/Schematics-and-Datasheets#datasheet)
 
 * [**FAQs**](https://github.com/ElectronicCats/CatWANShield/wiki/FAQs)
+  * [What is the difference between LoRa and LoRaWAN?](https://github.com/ElectronicCats/CatWANShield/wiki/FAQs#what-is-the-difference-between-lora-and-lorawan)
   * [Contact Us](https://github.com/ElectronicCats/CatWANShield/wiki/FAQs#my-question-is-not-here)
