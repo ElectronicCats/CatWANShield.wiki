@@ -106,7 +106,9 @@ Now, when we open the serial port we can see that we are sending data.
 
 To verify that your board is configured correctly and that it now transmits through LoRaWAN, we will check in the LoRaWAN device manager (in our case TTN) that the information is received correctly.
 
+
 <p align="center">
-    <img src="https://github.com/ElectronicCats/CatWANShield/assets/44976441/d5caaf0c-aa6a-46d1-a5bd-dac7691a3bef" width="120%">
+    <img src="https://github.com/ElectronicCats/CatWANShield/assets/44976441/d3060365-6e4b-4115-b132-14c7c92cac29" width="150%">
     <br><strong>Data Received</strong>
 </p>
+
