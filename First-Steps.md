@@ -12,7 +12,7 @@ After installing the Arduino IDE you should see the next window.
  </p>
 </a>
 
-After installing the Arduino IDE, it will be essential to install the libraries needed to start utilizing the CatWAN Arduino LoRa Shield.
+After installing the Arduino IDE, it will be required to install the libraries needed to start with the CatWAN Arduino LoRa Shield.
 
 # Installing LoRa library
 
