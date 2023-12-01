@@ -100,7 +100,7 @@ As Beelan is a general-purpose library, we must modify the pins so that the Ardu
 Now, when we open the serial port we can see that we are sending data.
 
 <p align="center">
-    <img src="https://github.com/ElectronicCats/CatWANShield/assets/44976441/f3829137-ff79-41ed-a53d-234c2c532559" width="30%">
+    <img src="https://github.com/ElectronicCats/CatWANShield/assets/44976441/f3829137-ff79-41ed-a53d-234c2c532559" width="80%">
     <br><strong>Serial output</strong>
 </p>
 
