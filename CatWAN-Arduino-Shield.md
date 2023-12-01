@@ -20,4 +20,4 @@ The Arduino LoRa CatWAN Shield is a powerful long-range transceiver designed for
 * **Arduino UNO R4 Minima**
 * **Arduino UNO R4 WiFi**
 
-Explore endless possibilities with CatWAN Arduino LoRa Shield — simplicity, reliability, and connectivity in one.
+Explore endless possibilities with CatWAN Arduino LoRa Shield — simplicity, reliability, and connectivity; all in one.
