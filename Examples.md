@@ -67,4 +67,25 @@ For the following examples, we will use only a CatWAN Arduino LoRa Shield and an
 </p>
 
 ## LoRaWAN with ABP Class C using the Beelan LoRaWAN library
+
+Before continuing, in order to carry it out you need to have an end device configured. In our case we use TTN for this application and configure an ABP Class C device.
+
+![image](https://github.com/ElectronicCats/CatWANShield/assets/44976441/43ccf27d-7390-48cb-b5da-adc72286611c)
+
+
+Once configured your end device, you should look for:
+* DevAddr
+* NwkSKey
+* AppSKey
+
+
+Which are essential data to configure our board, and replace the values in the example code
+
+<p align="center">
+    <img src="https://github.com/ElectronicCats/CatWANShield/assets/44976441/2922c626-0f6a-4d63-a5d7-1a8d5332a0b7" width="60%">
+    <br><strong>Using a CatWAN Arduino LoRa Shield + Arduino UNO R4 WiFi</strong>
+</p>
+
+
+
 For this example, we will use the [Send Class A ABP example](https://github.com/ElectronicCats/Beelan-LoRaWAN/tree/master/examples/send-class-A-ABP) from the repository, you can find this in the [Beelan LoRaWAN examples](https://github.com/ElectronicCats/Beelan-LoRaWAN/tree/master/examples).
