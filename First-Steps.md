@@ -25,7 +25,7 @@ To do this, it is necessary to move your mouse to the menu and select “_Sketch
 </a>
 
 
-A new window will open, and write “**LoRa**”.
+A new window will open; write “**LoRa**”.
 
 <a>
  <p align="center">
@@ -34,7 +34,7 @@ A new window will open, and write “**LoRa**”.
 </a>
 
 
-The library that you have to look for is the one that has to say “_by Sandeep Mistry_”, as in the following image.
+The library you must look for is the one from “_by Sandeep Mistry_”, as in the following image.
 
 <a>
  <p align="center">
