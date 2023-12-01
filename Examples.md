@@ -76,7 +76,7 @@ For this example, we will use the "**class-C-ABP**" example from the Beelan LoRa
 </p>
 
 
-Before continuing, in order to carry it out you need to have an end device configured. In our case, we use TTN for this application and configure an ABP Class C device.
+Before continuing, in order to carry it out you need to have an end device configured. In our case, we use [TTN](https://www.thethingsnetwork.org) for this application and configure an ABP Class C device.
 
 Once you configured your end device, you should look for:
 * DevAddr
@@ -104,7 +104,7 @@ Now, when we open the serial port we can see that we are sending data.
     <br><strong>Serial output</strong>
 </p>
 
-To verify that your board is configured correctly and that it now transmits through LoRaWAN, we will check in the LoRaWAN device manager (in our case TTN) that the information is received correctly.
+To verify that your board is configured correctly and that it now transmits through LoRaWAN, we will check in the LoRaWAN device manager (in our case [TTN](https://www.thethingsnetwork.org)) that the information is received correctly.
 
 
 <p align="center">
