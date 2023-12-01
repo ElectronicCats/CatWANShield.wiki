@@ -1,6 +1,6 @@
 To use the CatWAN Arduino LoRa Shield you only need to download the latest version of [LoRa Library for Arduino](https://github.com/sandeepmistry/arduino-LoRa).
 
-# Downloading and Installing Arduino IDE
+# Downloading and installing Arduino IDE
 
 Click [here](https://support.arduino.cc/hc/en-us/articles/360019833020-Download-and-install-Arduino-IDE) to read the “Download and install Arduino IDE” article.
 
