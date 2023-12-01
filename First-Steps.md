@@ -44,28 +44,6 @@ The library that you have to look for is the one that has to say “_by Sandeep 
 
 After finding the library, it is necessary to press the button “_**Install**_”. 
 
-# Installing lmic library
-
-To install this library, first, you need to download the library directly from here: [lmic library](https://github.com/things-nyc/arduino-lmic).
-
-Second, it is necessary to move your mouse to the menu and select “_Sketch_”, select “_Include Library_” from the list, and click on “_Add .ZIP Library..._”.
-
-<a>
- <p align="center">
-  <img src="https://github.com/ElectronicCats/CatWANShield/assets/44976441/9e8480da-4c96-4c4a-8159-0b7ec9c28617" height="500" />
- </p>
-</a>
-
-Find the library in your default downloads folder and select the previously downloaded .zip file.
-
-When installing it in the Arduino IDE console, a message similar to the following should appear confirming that the library has been added:
-
-<a>
- <p align="center">
-  <img src="https://github.com/ElectronicCats/CatWANShield/assets/44976441/adbce24f-2315-4936-a2d1-6b1f254aa29b" height="200" />
- </p>
-</a>
-
 # Installing Beelan LoRaWAN library
 
 To do this, it is necessary to move your mouse to the menu and select “_Sketch_”, select “_Include Library_” from the list, and click on “_Manage Libraries_”.
