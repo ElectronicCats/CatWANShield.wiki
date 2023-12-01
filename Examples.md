@@ -30,14 +30,14 @@ In this case, we will use the Arduino UNO R3 together with the CatWAN Arduino Lo
 
 For this first example, we will use the basic examples from the repository, you can find this in the [LoRa Examples folder](https://github.com/ElectronicCats/CatWANShield/tree/master/Examples/LoRa_PHY).
 
-If you are using two Arduino UNO boards and two CatWAN Arduino LoRa Shields, you will only have to upload the codes from the examples folder: [LoRa Examples folder](https://github.com/ElectronicCats/CatWANShield/tree/master/Examples/LoRa_PHY).
+If you are using two Arduino UNO boards and two CatWAN Arduino LoRa Shields, you will only have to upload the codes from the LoRa Examples folder.
 
 <p align="center">
     <img src="https://github.com/ElectronicCats/CatWANShield/assets/44976441/64db546f-d8b2-4ba0-8793-94cda0bf51e7" width="80%">
     <br><strong>Using two CatWAN Arduino LoRa Shield + Arduino UNO R4 WiFi</strong>
 </p>
 
-In case you use an **Arduino UNO + CatWAN Arduino LoRa Shield** and another different board with LoRa. The code to upload to your Arduino UNO must be one of those found in the [LoRa Examples folder](https://github.com/ElectronicCats/CatWANShield/tree/master/Examples/LoRa_PHY) according to its role (Sender or Receiver) and the code to upload to your other board will depend on the module and library used.
+In case you use an **Arduino UNO + CatWAN Arduino LoRa Shield** and another different board with LoRa. The code to upload to your Arduino UNO must be one of those found in the LoRa Examples folder according to its role (Sender or Receiver) and the code to upload to your other board will depend on the module and library used.
 
 
 In this case, **we will use a BastWAN as a sender device and a CatWAN Arduino LoRa Shield + Arduino R4 WiFi as a receiver device**.
@@ -104,7 +104,7 @@ Now, when we open the serial port we can see that we are sending data.
     <br><strong>Serial output</strong>
 </p>
 
-To verify that your board is configured correctly and that it now transmits through LoRaWAN, we will check in the LoRaWAN device manager (in our case [TTN](https://www.thethingsnetwork.org)) that the information is received correctly.
+To verify that your board is configured correctly and that it now transmits through LoRaWAN, we will check in the LoRaWAN device manager (in our case TTN) that the information is received correctly.
 
 
 <p align="center">
