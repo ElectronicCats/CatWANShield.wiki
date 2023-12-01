@@ -97,4 +97,16 @@ As Beelan is a general-purpose library, we must modify the pins so that the Ardu
     <br><strong>Setting the data pins</strong>
 </p>
 
-Finally...
+Now, when we open the serial port we can see that we are sending data.
+
+<p align="center">
+    <img src="https://github.com/ElectronicCats/CatWANShield/assets/44976441/f3829137-ff79-41ed-a53d-234c2c532559" width="30%">
+    <br><strong>Serial output</strong>
+</p>
+
+To verify that your board is configured correctly and that it now transmits through LoRaWAN, we will check in the LoRaWAN device manager (in our case TTN) that the information is received correctly.
+
+<p align="center">
+    <img src="https://github.com/ElectronicCats/CatWANShield/assets/44976441/d5caaf0c-aa6a-46d1-a5bd-dac7691a3bef" width="100%">
+    <br><strong>Data Received</strong>
+</p>
