@@ -10,23 +10,23 @@
     * [Compatible Boards](https://github.com/ElectronicCats/CatWANShield/wiki/CatWAN-Arduino-Shield#compatible-boards)
   * [How does it work?](https://github.com/ElectronicCats/CatWANShield/wiki/CatWAN-Arduino-Shield#)
 
+* [**Schematics and Datasheets**](https://github.com/ElectronicCats/CatWANShield/wiki/Schematics-and-Datasheets)
+  * [Schematics](https://github.com/ElectronicCats/CatWANShield/wiki/Schematics-and-Datasheets#schematics)
+  * [Datasheets](https://github.com/ElectronicCats/CatWANShield/wiki/Schematics-and-Datasheets#datasheet)
+
 * [**First Steps**](https://github.com/ElectronicCats/CatWANShield/wiki/First-Steps)
   * [Installing Arduno IDE](https://github.com/ElectronicCats/CatWANShield/wiki/First-Steps#downloading-and-installing-arduino-ide)
   * [Installing LoRa Library](https://github.com/ElectronicCats/CatWANShield/wiki/First-Steps#installing-lora-library)
   * [Installing Beelan LoRaWAN Library](https://github.com/ElectronicCats/CatWANShield/wiki/First-Steps#installing-beelan-lorawan-library)
 
 * [**Examples**](https://github.com/ElectronicCats/CatWANShield/wiki/Examples)
-  * [LoRa Examples](https://github.com/ElectronicCats/CatWANShield/wiki/Examples#using-lora)
-  * [LoRaWAN Examples](https://github.com/ElectronicCats/CatWANShield/wiki/Examples#using-lorawan)
+  * [LoRa Example](https://github.com/ElectronicCats/CatWANShield/wiki/Examples#using-lora)
+  * [LoRaWAN Example](https://github.com/ElectronicCats/CatWANShield/wiki/Examples#using-lorawan)
 
 * [**LoRa and LoRaWAN**](https://github.com/ElectronicCats/CatWANShield/wiki/LoRa-and-LoRaWAN)
   * [What is LoRa?](https://github.com/ElectronicCats/CatWANShield/wiki/LoRa-and-LoRaWAN#what-is-lora-long-range)
   * [What is LoRaWAN?](https://github.com/ElectronicCats/CatWANShield/wiki/LoRa-and-LoRaWAN#what-is-lorawan-long-range-wide-area-network)
     * [Examples of LoRaWAN usage](https://github.com/ElectronicCats/CatWANShield/wiki/LoRa-and-LoRaWAN#examples-of-lorawan-usage)
-
-* [**Schematics and Datasheets**](https://github.com/ElectronicCats/CatWANShield/wiki/Schematics-and-Datasheets)
-  * [Schematics](https://github.com/ElectronicCats/CatWANShield/wiki/Schematics-and-Datasheets#schematics)
-  * [Datasheets](https://github.com/ElectronicCats/CatWANShield/wiki/Schematics-and-Datasheets#datasheet)
 
 * [**FAQs**](https://github.com/ElectronicCats/CatWANShield/wiki/FAQs)
   * [What is the difference between LoRa and LoRaWAN?](https://github.com/ElectronicCats/CatWANShield/wiki/FAQs#what-is-the-difference-between-lora-and-lorawan)
