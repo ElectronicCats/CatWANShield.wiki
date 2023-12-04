@@ -8,7 +8,6 @@
   * [What is CatWAN Arduino Shield?](https://github.com/ElectronicCats/CatWANShield/wiki/CatWAN-Arduino-Shield#what-is-catwan-arduino-shield)
     * [Key Features](https://github.com/ElectronicCats/CatWANShield/wiki/CatWAN-Arduino-Shield#key-features)
     * [Compatible Boards](https://github.com/ElectronicCats/CatWANShield/wiki/CatWAN-Arduino-Shield#compatible-boards)
-  * [How does it work?](https://github.com/ElectronicCats/CatWANShield/wiki/CatWAN-Arduino-Shield#)
 
 * [**Schematics and Datasheets**](https://github.com/ElectronicCats/CatWANShield/wiki/Schematics-and-Datasheets)
   * [Schematics](https://github.com/ElectronicCats/CatWANShield/wiki/Schematics-and-Datasheets#schematics)
