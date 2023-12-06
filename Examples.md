@@ -1,4 +1,4 @@
-As mentioned earlier, the Catwan Arduino LoRa Shield supports both LoRa and LoRaWAN technologies. In the following section, we will explore how to utilize each of these technologies for various exercises and applications.
+The LoRa and LoRaWAN technologies are supported by the Catwan Arduino LoRa Shield, as was previously described. We will look at how each of these technologies may be used for different exercises and applications in the section that follows.
 
 For the following examples, we will need an Arduino UNO board (in this case, we will use an Arduino UNO R4 WiFi) and the CatWAN Arduino LoRa Shield.
 
