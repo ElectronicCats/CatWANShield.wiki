@@ -4,6 +4,11 @@
 
 * [**Home**](https://github.com/ElectronicCats/CatWANShield/wiki)
 
+* [**LoRa and LoRaWAN**](https://github.com/ElectronicCats/CatWANShield/wiki/LoRa-and-LoRaWAN)
+  * [What is LoRa?](https://github.com/ElectronicCats/CatWANShield/wiki/LoRa-and-LoRaWAN#what-is-lora-long-range)
+  * [What is LoRaWAN?](https://github.com/ElectronicCats/CatWANShield/wiki/LoRa-and-LoRaWAN#what-is-lorawan-long-range-wide-area-network)
+    * [Examples of LoRaWAN usage](https://github.com/ElectronicCats/CatWANShield/wiki/LoRa-and-LoRaWAN#examples-of-lorawan-usage)
+
 * [**CatWAN Arduino LoRa Shield**](https://github.com/ElectronicCats/CatWANShield/wiki/CatWAN-Arduino-Shield)
   * [What is CatWAN Arduino Shield?](https://github.com/ElectronicCats/CatWANShield/wiki/CatWAN-Arduino-Shield#what-is-catwan-arduino-shield)
     * [Key Features](https://github.com/ElectronicCats/CatWANShield/wiki/CatWAN-Arduino-Shield#key-features)
@@ -21,11 +26,6 @@
 * [**Examples**](https://github.com/ElectronicCats/CatWANShield/wiki/Examples)
   * [LoRa Example](https://github.com/ElectronicCats/CatWANShield/wiki/Examples#using-lora)
   * [LoRaWAN Example](https://github.com/ElectronicCats/CatWANShield/wiki/Examples#using-lorawan)
-
-* [**LoRa and LoRaWAN**](https://github.com/ElectronicCats/CatWANShield/wiki/LoRa-and-LoRaWAN)
-  * [What is LoRa?](https://github.com/ElectronicCats/CatWANShield/wiki/LoRa-and-LoRaWAN#what-is-lora-long-range)
-  * [What is LoRaWAN?](https://github.com/ElectronicCats/CatWANShield/wiki/LoRa-and-LoRaWAN#what-is-lorawan-long-range-wide-area-network)
-    * [Examples of LoRaWAN usage](https://github.com/ElectronicCats/CatWANShield/wiki/LoRa-and-LoRaWAN#examples-of-lorawan-usage)
 
 * [**FAQs**](https://github.com/ElectronicCats/CatWANShield/wiki/FAQs)
   * [What is the difference between LoRa and LoRaWAN?](https://github.com/ElectronicCats/CatWANShield/wiki/FAQs#what-is-the-difference-between-lora-and-lorawan)
