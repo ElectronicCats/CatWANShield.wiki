@@ -1,7 +1,7 @@
 # **Welcome to the CatWAN Shield wiki!**
 
 <p align="center">
-    <img src="https://github.com/ElectronicCats/CatWANShield/assets/44976441/8de6e8b1-e15e-40ff-b99f-82983276b99c" width="40%">
+    <img src="https://github.com/ElectronicCats/CatWANShield/assets/44976441/8de6e8b1-e15e-40ff-b99f-82983276b99c" width="60%">
     <br><strong>CatWAN Shield</strong>
 </p>
 
