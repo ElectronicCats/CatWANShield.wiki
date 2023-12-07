@@ -1,5 +1,10 @@
 ## What is CatWAN Arduino Shield?
 
+<p align="center">
+    <img src="https://github.com/ElectronicCats/CatWANShield/assets/44976441/8de6e8b1-e15e-40ff-b99f-82983276b99c" width="60%">
+    <br><strong>CatWAN Arduino LoRa Shield</strong>
+</p>
+
 The Arduino LoRa CatWAN Shield is a powerful long-range transceiver designed for Arduino, utilizing LoRa shield technology. Built on open-source libraries such as lmic and RFM95, this shield facilitates data transmission over extended distances with minimal data and power consumption.
 
 
