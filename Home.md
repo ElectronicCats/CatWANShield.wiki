@@ -11,8 +11,6 @@ Transform your Arduino UNO board with the CatWAN Arduino LoRa Shield, unlocking 
 
 <p align="center">
     <a href="https://electroniccats.com/store/loracatshield/">
-        <img src="https://electroniccats.com/wp-content/uploads/badge_store.png" alt="CatWANShield" height="130">
-        <br>
-        <strong>Find yours here!</strong>
+        <img src="https://github.com/ElectronicCats/flipper-shields/assets/44976441/0c617467-052b-4ab1-a3b9-ba36e1f55a91" alt="CatWANShield" height="130">
     </a>
 </p>
