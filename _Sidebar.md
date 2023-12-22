@@ -4,7 +4,7 @@
 
 * [**Home**](https://github.com/ElectronicCats/CatWANShield/wiki)
 
-* [**LoRa and LoRaWAN**](https://github.com/ElectronicCats/CatWANShield/wiki/LoRa-and-LoRaWAN)
+* [**How do LoRa and LoRaWAN work?**](https://github.com/ElectronicCats/CatWANShield/wiki/1.-How-do-LoRa-and-LoRaWAN-work%3F)
   * [What is LoRa?](https://github.com/ElectronicCats/CatWANShield/wiki/LoRa-and-LoRaWAN#what-is-lora-long-range)
   * [What is LoRaWAN?](https://github.com/ElectronicCats/CatWANShield/wiki/LoRa-and-LoRaWAN#what-is-lorawan-long-range-wide-area-network)
     * [Examples of LoRaWAN usage](https://github.com/ElectronicCats/CatWANShield/wiki/LoRa-and-LoRaWAN#examples-of-lorawan-usage)
