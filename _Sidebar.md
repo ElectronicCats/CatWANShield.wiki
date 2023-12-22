@@ -22,10 +22,10 @@
     * [Power Supply Stage](https://github.com/ElectronicCats/CatWANShield/wiki/3.-Understanding-CatWAN-Shield#power-supply-stage)
     * [Arduino UNO PINOUT](https://github.com/ElectronicCats/CatWANShield/wiki/3.-Understanding-CatWAN-Shield#arduino-uno-pinout)
 
-* [**First Steps**](https://github.com/ElectronicCats/CatWANShield/wiki/First-Steps)
-  * [Installing Arduino IDE](https://github.com/ElectronicCats/CatWANShield/wiki/First-Steps#downloading-and-installing-arduino-ide)
-  * [Installing LoRa Library](https://github.com/ElectronicCats/CatWANShield/wiki/First-Steps#installing-lora-library)
-  * [Installing Beelan LoRaWAN Library](https://github.com/ElectronicCats/CatWANShield/wiki/First-Steps#installing-beelan-lorawan-library)
+* [**First Steps with CatWAN Shield**](https://github.com/ElectronicCats/CatWANShield/wiki/4.-First-Steps-with-CatWAN-Shield)
+  * [Downloading and installing Arduino IDE](https://github.com/ElectronicCats/CatWANShield/wiki/4.-First-Steps-with-CatWAN-Shield#downloading-and-installing-arduino-ide)
+  * [Installing LoRa Library](https://github.com/ElectronicCats/CatWANShield/wiki/4.-First-Steps-with-CatWAN-Shield#installing-lora-library)
+  * [Installing Beelan LoRaWAN Library](https://github.com/ElectronicCats/CatWANShield/wiki/4.-First-Steps-with-CatWAN-Shield#installing-beelan-lorawan-library)
 
 * [**Examples**](https://github.com/ElectronicCats/CatWANShield/wiki/Examples)
   * [LoRa Example](https://github.com/ElectronicCats/CatWANShield/wiki/Examples#using-lora)
